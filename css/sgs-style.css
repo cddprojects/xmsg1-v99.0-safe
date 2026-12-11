@@ -1,6 +1,7 @@
 @font-face{font-family:"Newsreader";font-style:normal;font-weight:200 800;font-display:swap;src:url(../fonts/newsreader-latin-opsz-normal.woff2) format("woff2")}
 @font-face{font-family:"Newsreader";font-style:italic;font-weight:200 800;font-display:swap;src:url(../fonts/newsreader-latin-opsz-italic.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(../fonts/inter-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:"Flexmark";font-style:normal;font-weight:600;font-display:block;src:url(../fonts/flexlyne-mark.woff2) format("woff2")}
 
 :root{
   --bg:#f5f7f6;
@@ -55,7 +56,7 @@ section{padding:clamp(3.5rem,7vw,6rem) 0}
 .brand{display:inline-flex;align-items:center;gap:.6rem;color:var(--ink);text-decoration:none;margin-right:auto}
 .logo-mark svg{width:36px;height:36px}
 .wm{font:600 1.35rem/1 var(--f-head);letter-spacing:-.02em}
-.wm b{font-weight:600;color:var(--coral);margin-left:.15rem}
+.wm b{font-weight:600;color:var(--coral)}
 .nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;align-items:center}
 .nav ul li{margin:0}
 .nav ul a{display:block;font-size:.94rem;font-weight:500;color:var(--ink);text-decoration:none;padding:.5rem .8rem;border-radius:10px}

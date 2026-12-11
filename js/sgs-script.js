@@ -95,9 +95,9 @@
       var el = document.getElementById(id);
       return el ? el.value.trim() : "";
     };
-    var subject = "Curate Line: " + (value("topic") || "message");
+    var subject = "Flexlyne: " + (value("topic") || "message");
     var body = "Name: " + value("name") + "\nEmail: " + value("email") + "\n\n" + value("msg");
-    window.location.href = "mailto:support@curateline.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    window.location.href = "mailto:support@flexlyne.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     setTimeout(function () { window.location.href = form.getAttribute("data-thanks") || "thank-you/"; }, 700);
   });
 })();
